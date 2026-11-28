@@ -1,63 +1,58 @@
 # Jean Mortaza
 
-> **Founder · Estrategista Digital · Autor · Intelligence Architect**
-> 📍 Rio Grande do Sul, Brasil · 🗣 South Summit Brazil 2026
+> **Fundador da .mtz · Autor · Segurança da informação e psicologia política**
+> 📍 Rio Grande do Sul, Brasil · 🎤 South Summit Brazil 2026
 
-Construo sistemas de inteligência que conectam comportamento humano, dados e estratégia. Fundador de duas empresas especializadas em inteligência digital, eleitoral e comportamental — com atuação em campanhas, governo, setor privado e segurança pública no Brasil.
-
----
-
-## 🏢 Empresas
-
-| Empresa | Descrição |
-|--------|-----------|
-| **.mtz — Inteligência Criativa** `mtz.ag` | Agência de inteligência digital especializada em campanhas eleitorais, perfilamento psicográfico e comunicação orientada por dados. Criadora do Motor de Classificação Tipológica v7.0 — 39 dimensões, 47.600+ keywords, OCEAN/Big Five, DISC e 9 segmentos políticos brasileiros. |
-| **JJ — Inteligência Estratégica** | Operações de inteligência estratégica para candidatos, partidos e empresas. Análise comportamental de eleitorado, monitoramento de redes sociais e mobilização digital em escala. |
+Fundei e toco sozinho a **.mtz**, uma empresa de tecnologia que coleta o próprio dado (rádio, TV, imprensa, redes e grupos) e usa IA para transformar esse volume em decisão. Venho da investigação em fontes abertas (OSINT) e das campanhas políticas de alta pressão; hoje passo a maior parte do tempo escrevendo código e desenhando produto.
 
 ---
 
-## 🚀 Plataformas
+## 🏗 O que estou construindo
 
-| Produto | URL | Descrição |
-|---------|-----|-----------|
-| **Vetor** | [vetor.me](https://vetor.me) | SaaS de inteligência comportamental com Monitor Social, Pesquisas, Pulso (NR-01/compliance psicossocial) e Análise OCEAN/Big Five |
-| **Mobiliza** | mobiliza.app | Campaign OS completo para candidatos e partidos. Mobilização digital em escala. |
+| Produto | Site | O que é |
+|---|---|---|
+| **Mobiliza** | [mobiliza.me](https://mobiliza.me) | Plataforma para campanhas e mandatos: escuta de rádio, TV, redes e grupos, atendimento ao cidadão, mobilização e inteligência política num lugar só. |
+| **Mithril** | [mithril.tech](https://mithril.tech) | A mesma plataforma para empresas e governos: escuta, atendimento e monitoramento de marca e de gestão pública. |
+| **Merebor** | [merebor.me](https://merebor.me) | IA local, na sua máquina. Pequenos computadores que rodam modelos sem depender da nuvem. Soberania de dados. Em construção. |
+| **memex.id** | [memex.id](https://memex.id) | Tecnologia de segurança pública e inteligência, cedida a órgãos públicos por cooperação. |
 
----
-
-## 📖 Livros Publicados
-
-- **O Algoritmo das Massas** — Como o comportamento digital molda decisões políticas na era das redes sociais e da IA
-- **OSINT: Técnicas e Ferramentas** *(2016)* — Referência técnica em inteligência de fontes abertas e investigação digital
+Todos nascem na [.mtz](https://mtz.tech), que também faz impressão 3D para dar forma física aos produtos.
 
 ---
 
-## 🛠 Stack Técnico
+## 📖 Livros
+
+- **O Algoritmo das Massas** *(2025)*: como o comportamento digital molda decisões políticas na era das redes e da IA.
+- **O Inconsciente Político** *(em escrita)*: política, inconsciente coletivo e IA.
+- **Manual de OSINT** *(2016)*: investigação em fontes abertas e segurança na internet.
+
+---
+
+## 🛠 Stack
 
 ```
-Python · n8n · Supabase · Anthropic API · OpenAI API · Evolution API
-Lovable · Vercel · WhatsApp API · OCEAN/Big Five · NLP · Data Science
-OSINT · Cyber Intelligence · Psicografia · Análise Comportamental
+TypeScript · React · Vite · Tailwind · Supabase (Postgres + Edge Functions em Deno)
+React Native / Expo · Python · Vercel
+Anthropic · OpenAI · Groq · IA local (modelos abertos rodando na borda)
 ```
 
 ---
 
-## 🧠 Áreas de Atuação
+## 🧠 Interesses
 
-`Inteligência Eleitoral` `Psicologia Política` `Análise Comportamental`
-`OSINT & Investigação Digital` `Memética` `Segurança da Informação`
-`Marketing Político` `IA Aplicada` `Data Science`
+`Escuta social` `IA local e de borda` `Soberania de dados` `OSINT`
+`Segurança da informação` `Psicologia política` `Desinformação`
 
 ---
 
 ## 📬 Contato
 
-- ✉️ **Email:** mortaza@protonmail.com
-- 🌐 **Site:** [jeanmortaza.com.br](https://jeanmortaza.com.br)
-- 𝕏 **Twitter/X:** [@jpmortaza](https://twitter.com/jpmortaza)
+- ✉️ mortaza@protonmail.com
+- 🌐 [jeanmortaza.com.br](https://jeanmortaza.com.br) · [mtz.tech](https://mtz.tech)
+- 𝕏 [@jpmortaza](https://x.com/jpmortaza)
 
 ---
 
 <div align="center">
-  <sub>// construindo sistemas de inteligência desde 2016 · Rio Grande do Sul, Brasil</sub>
+  <sub>.mtz · o ponto final é só o começo · Rio Grande do Sul, Brasil</sub>
 </div>
