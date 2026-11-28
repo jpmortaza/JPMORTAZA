@@ -3,7 +3,7 @@
 > **Fundador da .mtz · Autor · Segurança da informação e psicologia política**
 > 📍 Rio Grande do Sul, Brasil · 🎤 South Summit Brazil 2026
 
-Sou fundador da **.mtz**, uma empresa de tecnologia que coleta dados de rádio, TV, imprensa, redes e grupos, respeitando a LGPD, e usa IA para transformar esse volume em decisão. Venho da investigação em fontes abertas (OSINT) e das campanhas políticas de alta pressão; hoje passo a maior parte do tempo escrevendo código e desenhando produto.
+Sou fundador da **.mtz**, uma empresa de tecnologia que coleta dados de rádio, TV, imprensa, redes e grupos, respeitando a LGPD, e usa um algoritmo próprio para analisar esses dados em massa, entregando dezenas de possibilidades para empresas e governos. Venho da investigação em fontes abertas (OSINT) e das campanhas políticas de alta pressão; hoje passo a maior parte do tempo escrevendo código e desenhando produto.
 
 ---
 
