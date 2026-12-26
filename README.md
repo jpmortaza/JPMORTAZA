@@ -1,18 +1,19 @@
 # Jean Mortaza
 
 > **Fundador da .mtz · Autor · Segurança da informação e psicologia política**
-> 📍 Rio Grande do Sul, Brasil · 🎤 South Summit Brazil 2026
+> 📍 Porto Alegre, Rio Grande do Sul, Brasil · 🎤 South Summit Brazil 2026
 
-Sou fundador da **.mtz**, uma empresa de tecnologia que coleta dados de rádio, TV, imprensa, redes e grupos, respeitando a LGPD, e usa um algoritmo próprio para analisar esses dados em massa, entregando dezenas de possibilidades para empresas e governos.
+Sou fundador da **.mtz**, uma empresa de tecnologia que coleta dados de rádio, TV, imprensa, redes e grupos, respeitando a LGPD, e usa um algoritmo próprio para analisar esses dados em massa, entregando dezenas de possibilidades para empresas e governos. Hoje a .mtz também implementa agentes de IA nos processos de empresas e órgãos públicos, com capacitação das equipes.
 ---
 
 ## 🏗 O que estou construindo
 
 | Produto | Site | O que é |
 |---|---|---|
-| **Mobiliza** | [mobiliza.me](https://mobiliza.me) | Plataforma para campanhas e mandatos: escuta de rádio, TV, redes e grupos, atendimento ao cidadão, mobilização e inteligência política num lugar só. |
+| **Mobiliza** | [mtz.tech](https://mtz.tech) | Plataforma para campanhas e mandatos: escuta de rádio, TV, redes e grupos, atendimento ao cidadão, mobilização e inteligência política num lugar só. |
 | **Mithril** | [mithril.tech](https://mithril.tech) | A mesma plataforma para empresas e governos: escuta, atendimento e monitoramento de marca e de gestão pública. |
 | **Merebor** | [merebor.me](https://merebor.me) | IA local, na sua máquina. Pequenos computadores que rodam modelos sem depender da nuvem. Soberania de dados. Em construção. |
+| **Mestral** | [mestral.ai](https://mestral.ai) | Fluência em IA para pessoas, escolas, empresas e governos. Aprender a pensar com IA, decidindo. |
 | **memex.id** | [memex.id](https://memex.id) | Tecnologia de segurança pública e inteligência, cedida a órgãos públicos por cooperação. |
 
 Todos nascem na [.mtz](https://mtz.tech), que também faz impressão 3D para dar forma física aos produtos.
